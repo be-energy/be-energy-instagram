@@ -10,3 +10,5 @@
 - 2026-11-26T09:16 · reel · 2026-11-26-reel-potencia · Reel: ¿pagas potencia que no usas? · https://www.instagram.com/reel/DgMwt4ws-bB/
 - 2026-11-27T09:16 · feed · 2026-11-27-20td-30td · Diferencias 2.0TD vs 3.0TD · https://www.instagram.com/p/DgPViKSiVh7/
 - 2026-11-27T10:19 · story · 2026-11-27-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4039574180945093754
+- 2026-11-30T10:30 · feed · 2026-11-30-checklist-administradores · Checklist anual del contrato de luz para administradores de fincas · https://www.instagram.com/p/DgXMby5Gs3F/
+- 2026-11-30T10:30 · story · 2026-11-30-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4041753969961889847
