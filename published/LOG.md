@@ -13,3 +13,4 @@
 - 2026-11-30T10:30 · feed · 2026-11-30-checklist-administradores · Checklist anual del contrato de luz para administradores de fincas · https://www.instagram.com/p/DgXMby5Gs3F/
 - 2026-11-30T10:30 · story · 2026-11-30-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4041753969961889847
 - 2026-12-01T09:48 · linkedin · 2026-12-01-linkedin-checklist-anual · LinkedIn: checklist anual del contrato de luz para administradores · https://www.linkedin.com/feed/update/urn:li:ugcPost:7533467079576866816/
+- 2026-12-01T12:21 · story · 2026-12-01-story-consejo · Story: descarga tu curva de consumo · https://www.instagram.com/stories/beenergy.es/4042534632092570636
