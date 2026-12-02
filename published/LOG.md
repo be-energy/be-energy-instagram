@@ -14,3 +14,5 @@
 - 2026-11-30T10:30 · story · 2026-11-30-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4041753969961889847
 - 2026-12-01T09:48 · linkedin · 2026-12-01-linkedin-checklist-anual · LinkedIn: checklist anual del contrato de luz para administradores · https://www.linkedin.com/feed/update/urn:li:ugcPost:7533467079576866816/
 - 2026-12-01T12:21 · story · 2026-12-01-story-consejo · Story: descarga tu curva de consumo · https://www.instagram.com/stories/beenergy.es/4042534632092570636
+- 2026-12-02T10:40 · feed · 2026-12-02-bolsillo-vecinos · Dato: lo que la comunidad paga de más sale del bolsillo de cada vecino · https://www.instagram.com/p/DgcXGmLDYZP/
+- 2026-12-02T10:40 · story · 2026-12-02-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4043208320470552987
