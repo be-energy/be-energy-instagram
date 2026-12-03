@@ -16,3 +16,4 @@
 - 2026-12-01T12:21 · story · 2026-12-01-story-consejo · Story: descarga tu curva de consumo · https://www.instagram.com/stories/beenergy.es/4042534632092570636
 - 2026-12-02T10:40 · feed · 2026-12-02-bolsillo-vecinos · Dato: lo que la comunidad paga de más sale del bolsillo de cada vecino · https://www.instagram.com/p/DgcXGmLDYZP/
 - 2026-12-02T10:40 · story · 2026-12-02-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4043208320470552987
+- 2026-12-03T08:37 · linkedin · 2026-12-03-linkedin-economia-familias · LinkedIn: lo que se paga de más sale del bolsillo de las familias · https://www.linkedin.com/feed/update/urn:li:share:7534174037405532160/
