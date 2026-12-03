@@ -17,3 +17,4 @@
 - 2026-12-02T10:40 · feed · 2026-12-02-bolsillo-vecinos · Dato: lo que la comunidad paga de más sale del bolsillo de cada vecino · https://www.instagram.com/p/DgcXGmLDYZP/
 - 2026-12-02T10:40 · story · 2026-12-02-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4043208320470552987
 - 2026-12-03T08:37 · linkedin · 2026-12-03-linkedin-economia-familias · LinkedIn: lo que se paga de más sale del bolsillo de las familias · https://www.linkedin.com/feed/update/urn:li:share:7534174037405532160/
+- 2026-12-03T11:29 · reel · 2026-12-03-reel-tranquilidad · Reel: pagar la luz sin entenderla (tranquilidad y libertad) · https://www.instagram.com/reel/DgfBe9ETtWk/
