@@ -1,0 +1,47 @@
+{
+  "kind": "reel",
+  "publish_at": "2026-12-10T10:00:00+01:00",
+  "topic": "Reel: comparar ofertas de luz con criterio",
+  "caption": "¿Eliges la oferta de luz solo por el precio que te dicen por teléfono? 📞\n\nComparar bien es mirar algo más: cómo se reparte el precio por periodos, si es precio fijo o indexado, si hay permanencia y, sobre todo, cómo consumes tú.\n\nEn be-energy comparamos ofertas del mercado con tus datos reales y te explicamos las diferencias. No somos comercializadora: decides tú.\n\n👉 Estudio gratuito en be-energy.es (enlace en la bio)\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #empresas #ofertasdeluz #eficienciaenergetica",
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Antes de cambiar",
+      "title": "No compares *solo el precio*",
+      "subtitle": "4 cosas que miramos antes."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Precio *por periodos*",
+      "body": "No todas las horas cuestan igual."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Fijo o *indexado*",
+      "body": "Cada uno encaja con un perfil distinto."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Ojo a la *permanencia*",
+      "body": "Y a lo que cuesta salir."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Tu forma *de consumir*",
+      "body": "La mejor oferta depende de ti."
+    },
+    {
+      "type": "cta",
+      "title": "¿Comparamos *por ti?*",
+      "body": "Con tus datos y sin compromiso.",
+      "button": "be-energy.es"
+    }
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "duration": 29.2
+}

@@ -1,0 +1,51 @@
+{
+  "publish_at": "2026-12-07T10:00:00+01:00",
+  "topic": "Cómo leer tu factura de luz, línea a línea",
+  "caption": "¿Abres la factura de la luz, miras el total y la cierras? 🧾 No eres el único.\n\nEntenderla es más fácil de lo que parece. Casi todo se resume en unas pocas líneas: potencia, energía, impuestos y alquiler del contador.\n\nCuando sabes qué es cada cosa, sabes también dónde mirar si algo no cuadra.\n\nGuárdalo para la próxima factura 📌 Y si prefieres que la revisemos contigo: estudio gratuito en be-energy.es 🔗\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #eficienciaenergetica #empresas #factura",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Explicado fácil",
+      "title": "Cómo leer tu *factura de luz*",
+      "subtitle": "Lo que significa cada línea, sin tecnicismos."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Término de *potencia*",
+      "body": "Lo que pagas por tener disponibles los kW contratados, los uses o no. Se cobra por días."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Término de *energía*",
+      "body": "Los kWh que has consumido de verdad, repartidos por periodos. No todas las horas cuestan lo mismo."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Impuestos y *contador*",
+      "body": "El impuesto sobre la electricidad, el alquiler del equipo de medida y, al final, el IVA."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Líneas que *conviene vigilar*",
+      "body": "En tarifas como la 3.0TD pueden aparecer excesos de potencia o energía reactiva. Si salen cada mes, hay algo que revisar."
+    },
+    {
+      "type": "cta",
+      "title": "¿La revisamos *contigo?*",
+      "body": "Te explicamos tu factura y te decimos si hay margen de ahorro. Gratis y sin compromiso.",
+      "button": "Estudio gratuito · be-energy.es"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "story",
+  "publish_at": "2026-12-08T13:00:00+01:00",
+  "topic": "Story: localiza tu CUPS en la factura",
+  "story": {
+    "type": "slide",
+    "label": "Consejo rápido",
+    "slide": {
+      "type": "point",
+      "title": "Localiza tu *CUPS*",
+      "body": "Es el código que identifica tu suministro. Viene en la factura y empieza por ES. Tenlo a mano: lo piden en cualquier gestión."
+    }
+  },
+  "images": [
+    "story.jpg"
+  ]
+}

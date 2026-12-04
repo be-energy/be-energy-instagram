@@ -162,7 +162,14 @@ def main():
     force = os.environ.get("FORCE_POST", "").strip()
     dry = os.environ.get("DRY_RUN") == "1"
     errors = 0
-    for folder in sorted((ROOT / "queue").iterdir()):
+    queue = ROOT / "queue"
+    folders = sorted(p for p in queue.iterdir() if p.is_dir()) if queue.is_dir() else []
+    if not folders:
+        print("Cola vacía: no hay nada que publicar")
+        return
+    if force and not (queue / force / "post.json").is_file():
+        print(f"AVISO: no existe queue/{force}/post.json")
+    for folder in folders:
         pj = folder / "post.json"
         if not pj.is_file():
             continue

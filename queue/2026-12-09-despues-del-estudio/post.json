@@ -1,0 +1,51 @@
+{
+  "publish_at": "2026-12-09T10:00:00+01:00",
+  "topic": "Qué pasa después del estudio: decides tú, con calma",
+  "caption": "\"¿Y si pido el estudio y luego me presionan para cambiar?\" ¿Te suena esa duda? 🤔\n\nAsí es como trabajamos después del estudio:\n\n🔎 Te contamos lo que hemos visto, claro y sin tecnicismos.\n⚖️ Si hay margen, te enseñamos las opciones y sus diferencias.\n🙌 Si no lo hay, también te lo decimos.\n🕊️ Y decides tú, con calma y sin presiones.\n\nNo somos comercializadora: nuestro trabajo es estar de tu lado. Estudio gratuito en be-energy.es 🔗\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #empresas #tranquilidad #consultoriaenergetica",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "¿Te suena esta duda?",
+      "title": "Y después del estudio, *¿qué pasa?*",
+      "subtitle": "Sin letra pequeña: así seguimos contigo."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Te lo *explicamos claro*",
+      "body": "Lo que hemos visto en tus facturas, contado sin tecnicismos y con tus propios datos."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Te enseñamos *las opciones*",
+      "body": "Si hay margen, comparamos ofertas del mercado y te contamos en qué se diferencia cada una."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Si no hay margen, *te lo decimos*",
+      "body": "A veces el contrato ya está bien. Saberlo también es tranquilidad."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Y decides *tú*",
+      "body": "Sin prisas ni presiones. No somos comercializadora: no te vendemos luz."
+    },
+    {
+      "type": "cta",
+      "title": "¿Empezamos *sin compromiso?*",
+      "body": "Pide tu estudio y quítate el tema de encima.",
+      "button": "Estudio gratuito · be-energy.es"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}
