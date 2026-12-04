@@ -19,3 +19,4 @@
 - 2026-12-03T08:37 · linkedin · 2026-12-03-linkedin-economia-familias · LinkedIn: lo que se paga de más sale del bolsillo de las familias · https://www.linkedin.com/feed/update/urn:li:share:7534174037405532160/
 - 2026-12-03T11:29 · reel · 2026-12-03-reel-tranquilidad · Reel: pagar la luz sin entenderla (tranquilidad y libertad) · https://www.instagram.com/reel/DgfBe9ETtWk/
 - 2026-12-04T09:20 · feed · 2026-12-04-energia-reactiva · Energía reactiva: el cargo que muchos no ven · https://www.instagram.com/p/DghXiCumvb1/
+- 2026-12-04T11:06 · story · 2026-12-04-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4044671212597078171
