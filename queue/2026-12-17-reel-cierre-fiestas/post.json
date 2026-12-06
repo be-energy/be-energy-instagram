@@ -1,0 +1,47 @@
+{
+  "kind": "reel",
+  "publish_at": "2026-12-17T10:00:00+01:00",
+  "topic": "Reel: cierras por fiestas, ¿y la luz? (empresas)",
+  "caption": "Cierras el negocio unos días por Navidad. ¿Y la luz, también descansa? 🎄\n\nAntes de bajar la persiana, dedica cinco minutos a repasar lo que se queda encendido: clima, rótulos, neveras vacías y equipos en espera.\n\nOjo: deja en marcha lo imprescindible, como la alarma, la seguridad y el frío con producto dentro ✅\n\nY si quieres empezar el año sabiendo en qué se va tu factura 👉 estudio gratuito en be-energy.es (enlace en la bio)\n\n#ahorroenergetico #facturadelaluz #empresas #pymes #comercio #hosteleria #eficienciaenergetica #navidad",
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Para tu negocio",
+      "title": "Cierras en Navidad. *¿Y la luz?*",
+      "subtitle": "Repasa esto antes de irte."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "El *clima*",
+      "body": "Prográmalo para los días de cierre."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Rótulos y *luces*",
+      "body": "Revisa los horarios del temporizador."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Neveras *vacías*",
+      "body": "Si no guardan nada, desconéctalas."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Equipos *en espera*",
+      "body": "Apágalos del todo, no en reposo."
+    },
+    {
+      "type": "cta",
+      "title": "¿Y tu *contrato?*",
+      "body": "Ese lo revisamos nosotros.",
+      "button": "be-energy.es"
+    }
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "duration": 26.9
+}

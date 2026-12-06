@@ -1,0 +1,51 @@
+{
+  "publish_at": "2026-12-16T10:00:00+01:00",
+  "topic": "Un tema menos para 2027: quitarse de encima la revisión de la luz",
+  "caption": "\"Lo de la luz ya lo miraremos después de fiestas.\" ¿Te suena? 🎄\n\nEs normal. Entre el trabajo, la familia y el cierre del año, revisar un contrato nunca es lo más urgente. Pero sigue ahí, ocupando sitio en tu cabeza.\n\nLa buena noticia: no tienes que hacerlo tú. Nos mandas una factura, la estudiamos y te lo contamos claro. Luego decides con calma.\n\nEmpieza el año con un tema menos. Estudio gratuito en be-energy.es (enlace en la bio) 🔗\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #empresas #tranquilidad #economiafamiliar",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "¿Te suena?",
+      "title": "“Ya lo miraré *después de fiestas”*",
+      "subtitle": "Lo de la luz siempre se queda para luego."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "No es *dejadez*",
+      "body": "Tienes mil cosas más urgentes: el trabajo, la familia, el cierre del año. Es normal."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Pero *sigue ahí*",
+      "body": "Cada factura que llega te recuerda que tenías que mirarlo. Y eso también cansa."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "No tienes que *hacerlo tú*",
+      "body": "Nos mandas una factura y la estudiamos. Tú no tienes que preparar nada más."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Y decides *con calma*",
+      "body": "Te contamos lo que vemos. Si tu contrato ya está bien, también te lo decimos."
+    },
+    {
+      "type": "cta",
+      "title": "Un tema menos *para 2027*",
+      "body": "Mándanos tu factura y dedica estos días a lo que de verdad importa.",
+      "button": "Estudio gratuito · be-energy.es"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

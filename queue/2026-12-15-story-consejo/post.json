@@ -1,0 +1,17 @@
+{
+  "kind": "story",
+  "publish_at": "2026-12-15T13:00:00+01:00",
+  "topic": "Story: ponte un aviso antes de que venza el contrato",
+  "story": {
+    "type": "slide",
+    "label": "Consejo rápido",
+    "slide": {
+      "type": "point",
+      "title": "Ponte un *aviso*",
+      "body": "Apunta en el móvil cuándo vence tu contrato de luz, con dos meses de margen. Así comparas sin prisas."
+    }
+  },
+  "images": [
+    "story.jpg"
+  ]
+}
