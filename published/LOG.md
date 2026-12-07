@@ -20,3 +20,5 @@
 - 2026-12-03T11:29 · reel · 2026-12-03-reel-tranquilidad · Reel: pagar la luz sin entenderla (tranquilidad y libertad) · https://www.instagram.com/reel/DgfBe9ETtWk/
 - 2026-12-04T09:20 · feed · 2026-12-04-energia-reactiva · Energía reactiva: el cargo que muchos no ven · https://www.instagram.com/p/DghXiCumvb1/
 - 2026-12-04T11:06 · story · 2026-12-04-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4044671212597078171
+- 2026-12-07T10:28 · feed · 2026-12-07-leer-factura · Cómo leer tu factura de luz, línea a línea · https://www.instagram.com/p/DgpNtS1Gpr3/
+- 2026-12-07T10:28 · story · 2026-12-07-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4046826117621528504
