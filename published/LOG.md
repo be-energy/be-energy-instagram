@@ -23,3 +23,4 @@
 - 2026-12-07T10:28 · feed · 2026-12-07-leer-factura · Cómo leer tu factura de luz, línea a línea · https://www.instagram.com/p/DgpNtS1Gpr3/
 - 2026-12-07T10:28 · story · 2026-12-07-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4046826117621528504
 - 2026-12-08T08:35 · linkedin · 2026-12-08-linkedin-despues-del-estudio · LinkedIn: qué pasa después del estudio (decidir con calma) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7535985431817949185/
+- 2026-12-08T12:12 · story · 2026-12-08-story-consejo · Story: localiza tu CUPS en la factura · https://www.instagram.com/stories/beenergy.es/4047603172029583833
