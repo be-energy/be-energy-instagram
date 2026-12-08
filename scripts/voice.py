@@ -105,10 +105,10 @@ def _piper(text, out_wav):
 import re
 
 # Pronunciación: cómo debe decir la voz algunas palabras (solo afecta al audio, no a los subtítulos).
-# be-energy se pronuncia "bi éneryi" (indicación de Gerardo, 08/12/2026).
+# be-energy se pronuncia "bi, enerlly" (indicación de Gerardo, 08/12/2026).
 SPOKEN = [
-    (r"\bbe[- ]?energy(?:\.es| punto es)", "bi, éneryi punto es"),
-    (r"\bbe[- ]?energy\b", "bi, éneryi"),
+    (r"\bbe[- ]?energy(?:\.es| punto es)", "bi, enerlly punto es"),
+    (r"\bbe[- ]?energy\b", "bi, enerlly"),
 ]
 
 
