@@ -4,7 +4,8 @@
 load_audio(text, out_wav, folder, scene) -> (samples float32 mono, sample_rate) o None
   1) Si la escena trae "audio": "archivo.wav|mp3|m4a" (grabación real dentro de la carpeta), se usa esa.
   2) Si hay un modelo de Piper en assets/voices/*.onnx, se sintetiza el texto (voz libre, sin conexión).
-     Se elige con la variable VOICE (nombre del .onnx sin extensión); por defecto el primero.
+     Se elige en assets/voices/voz.json: {"model": "es_ES-sharvard-medium", "speaker": "F"}
+     (o con las variables VOICE y VOICE_SPEAKER); si no, el primer .onnx.
   3) Si no hay ninguna de las dos, devuelve None y el vídeo sale sin voz (solo subtítulos).
 """
 import os
@@ -33,9 +34,29 @@ def _to_wav(src, dst):
                    check=True)
 
 
+def _conf():
+    import json
+    f = ROOT / "assets" / "voices" / "voz.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def _cfg():
+    c = _conf()
+    return os.environ.get("VOICE", c.get("model", "")), os.environ.get("VOICE_SPEAKER", c.get("speaker", ""))
+
+
+def _speaker_id(model):
+    import json
+    want = _cfg()[1]
+    if not want:
+        return None
+    ids = json.loads(Path(str(model) + ".json").read_text(encoding="utf-8")).get("speaker_id_map", {})
+    return ids.get(want)
+
+
 def piper_model():
     models = sorted((ROOT / "assets" / "voices").glob("*.onnx"))
-    want = os.environ.get("VOICE", "")
+    want = _cfg()[0]
     for m in models:
         if m.stem == want:
             return m
@@ -62,9 +83,22 @@ def _piper(text, out_wav):
                 from piper_tts import SynthesisConfig
             except ImportError:
                 from piper import SynthesisConfig
-            _voice.synthesize_wav(text, wf, syn_config=SynthesisConfig(length_scale=float(os.environ.get("VOICE_SPEED", "0.95"))))
+            _voice.synthesize_wav(text, wf, syn_config=SynthesisConfig(
+                length_scale=float(os.environ.get("VOICE_SPEED", _conf().get("speed", 0.95))),
+                noise_scale=float(_conf().get("noise_scale", 0.667)),
+                noise_w_scale=float(_conf().get("noise_w", 0.8)),
+                sentence_silence=float(_conf().get("sentence_silence", 0.0)),
+                speaker_id=_speaker_id(model)))
         except ImportError:
             _voice.synthesize(text, wf)
+    pitch = float(_conf().get("pitch", 1.0))
+    if abs(pitch - 1.0) > 0.01:
+        # tono algo más agudo (voz de personaje) manteniendo más o menos la duración
+        tmp = Path(str(out_wav) + ".p.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out_wav), "-af",
+                        f"asetrate={RATE}*{pitch},aresample={RATE},atempo={1 / pitch * 1.075:.3f},"
+                        "equalizer=f=3000:t=q:w=1:g=3", str(tmp)], check=True)
+        os.replace(tmp, out_wav)
     return True
 
 
