@@ -45,6 +45,11 @@ No centrarse solo en la potencia: quema a la audiencia. La consultoría ofrece m
 - Copy: gancho en la primera línea, 3–6 líneas con emojis moderados, CTA y 6–10 hashtags.
 - Hashtags base: #ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #eficienciaenergetica #potenciacontratada #empresas
 
+## Navidad (indicación de Gerardo, 08/12/2026): del 1 de diciembre al 6 de enero
+- **Visual (automático por fecha):** guirnalda de luces y nieve en el feed y las historias; en los vídeos narrados, Chispa lleva gorro de Papá Noel, cae nieve y la guirnalda parpadea (`scripts/xmas.py`). Se puede forzar o quitar con `"theme": "navidad"` / `"theme": "normal"` en post.json.
+- **Textos:** tono festivo y cercano donde encaje, sin forzarlo: cierre de año en la comunidad, cerrar el negocio por fiestas, propósitos de año nuevo ("empieza 2027 sabiendo lo que pagas"), tiempo en familia en vez de pelearse con facturas, la cuota de los vecinos en la cuesta de enero. 1 emoji navideño como mucho por caption (🎄 ✨ 🎁) y `#navidad` entre los hashtags. Chispa puede felicitar las fiestas en el reel ("¡Felices fiestas!") y la semana del 21 al 27 el post del miércoles o viernes puede ser una felicitación con mensaje útil.
+- Mismas reglas: nada de sorteos, regalos ni promociones inventadas; el CTA sigue siendo el estudio gratuito.
+
 ## Formato narrado con la mascota Chispa (indicación de Gerardo, 08/12/2026)
 El contenido era demasiado lineal: hay que hacerlo más visual, con un personaje que narre. Chispa es la mascota propia de be-energy (personaje verde con un rayo en la cabeza y un cable con enchufe; `scripts/mascot.py`). Habla con voz en off, la boca se mueve con la voz y lo que dice aparece en un bocadillo de subtítulos palabra a palabra.
 - **Se usa en:** el reel de la semana y la historia "Consejo rápido" del martes (en vídeo). Los teasers "Nuevo post" siguen siendo imagen.

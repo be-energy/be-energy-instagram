@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mascot  # noqa: E402
 import voice  # noqa: E402
+import xmas  # noqa: E402
 from render import GREY_L, LIGHT, LIME, TEAL, WHITE, ROOT, bebas, dm, draw_lines, fit  # noqa: E402
 from render_reel import FPS, H, M, W, Scene, encode, ease  # noqa: E402
 
@@ -128,6 +129,14 @@ def background(dark):
 
 # ---------------------------------------------------------------- decoración animada
 def deco(img, t, dark, seed):
+    if HAT:  # modo Navidad: nieve que cae y guirnalda que parpadea
+        d = ImageDraw.Draw(img)
+        cx, cy, r = W // 2, MASCOT_Y + 330, 400
+        a0 = (t * 40 + seed * 50) % 360
+        d.arc([cx - r, cy - r, cx + r, cy + r], a0, a0 + 230, fill=LIME if dark else (205, 222, 150), width=16)
+        xmas.snow(img, dark, seed=3, t=t, n=30, top=0)
+        xmas.garland(img, y=0, t=t, sag=30)
+        return
     d = ImageDraw.Draw(img)
     rng = np.random.default_rng(seed)
     # anillo que gira detrás de la mascota
@@ -269,12 +278,15 @@ def draw_bubble(img, words, pgs, ts, appear):
 _cache = {}
 
 
+HAT = False
+
+
 def mascot_img(mouth, blink, pose, t, look):
-    key = (round(mouth * 6), round(blink * 3), pose, int(t * 15) % 90, look)
+    key = (round(mouth * 6), round(blink * 3), pose, int(t * 15) % 90, look, HAT)
     if key not in _cache:
         if len(_cache) > 600:
             _cache.clear()
-        im = mascot.draw(mouth=key[0] / 6, blink=key[1] / 3, pose=pose, t=key[3] / 15, look=look)
+        im = mascot.draw(mouth=key[0] / 6, blink=key[1] / 3, pose=pose, t=key[3] / 15, look=look, hat=HAT)
         _cache[key] = im.resize((int(im.width * MASCOT_SCALE), int(im.height * MASCOT_SCALE)), Image.LANCZOS)
     return _cache[key]
 
@@ -389,13 +401,21 @@ def render_video(folder, scenes, out_name, cover_name=None):
         return round(total, 1), has_voice
 
 
+def _theme(spec):
+    global HAT
+    HAT = xmas.active(spec)
+    _cache.clear()
+
+
 def render_reel(folder, spec):
+    _theme(spec)
     dur, has_voice = render_video(folder, spec["scenes"], "reel.mp4", "cover.jpg")
     spec.update(video="reel.mp4", cover="cover.jpg", duration=dur, voice=has_voice)
     return spec
 
 
 def render_story(folder, spec):
+    _theme(spec)
     scenes = spec["story"]["scenes"]
     dur, has_voice = render_video(folder, scenes, "story.mp4")
     spec.pop("images", None)

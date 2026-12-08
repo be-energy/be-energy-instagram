@@ -72,6 +72,9 @@ def render(folder):
     else:
         inner = RENDER[st["slide"]["type"]](st["slide"], 1, 1)
         img = frame(inner, st.get("label", "Consejo rápido"), st.get("footer", "Estudio gratuito en be-energy.es"))
+    import xmas
+    if xmas.active(spec):
+        xmas.snow(img, True, seed=7, n=40, top=260, avoid=True)
     img.save(folder / "story.jpg", "JPEG", quality=92, optimize=True)
     spec["images"] = ["story.jpg"]
     (folder / "post.json").write_text(json.dumps(spec, ensure_ascii=False, indent=2), encoding="utf-8")

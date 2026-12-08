@@ -72,7 +72,20 @@ def _cable(d, t):
         d.rectangle(_box(ex + 34, ey + dy - 4, ex + 52, ey + dy + 4), fill=(180, 190, 190))
 
 
-def draw(mouth=0.0, blink=0.0, pose="rest", t=0.0, look=(0.0, 0.0)):
+def _santa_hat(d, top, t):
+    sw = math.sin(t * 2.6) * 10
+    red, white = (206, 52, 52), (250, 250, 250)
+    tipx, tipy = 468 + sw, top - 120
+    cone = [(160, top + 40), (440, top + 40), (420, top - 20), (tipx - 10, tipy + 10), (tipx, tipy),
+            (330, top - 105), (230, top - 60)]
+    poly = [(_p(x), _p(y)) for x, y in cone]
+    d.polygon(poly, fill=red)
+    d.line(poly + [poly[0]], fill=TEAL, width=_p(7), joint="curve")
+    d.rounded_rectangle(_box(136, top + 8, 464, top + 64), radius=_p(28), fill=white, outline=TEAL, width=_p(7))
+    d.ellipse(_box(tipx - 30, tipy - 30, tipx + 30, tipy + 30), fill=white, outline=TEAL, width=_p(7))
+
+
+def draw(mouth=0.0, blink=0.0, pose="rest", t=0.0, look=(0.0, 0.0), hat=False):
     img = Image.new("RGBA", (BASE_W * SS, BASE_H * SS), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     breathe = math.sin(t * 2.4) * 4
@@ -115,9 +128,12 @@ def draw(mouth=0.0, blink=0.0, pose="rest", t=0.0, look=(0.0, 0.0)):
         x = 255 + k * 32
         d.rounded_rectangle(_box(x, 625 - hgt, x + 18, 625), radius=_p(6), fill=TEAL if k < 2 else WHITE)
 
-    # rayo en la cabeza (antena)
-    d.line([(_p(300), _p(top + 6)), (_p(300), _p(top - 34))], fill=TEAL, width=_p(10))
-    _bolt(d, 300, top - 150, 1.0, math.sin(t * 3) * 0.12)
+    if not hat:
+        # rayo en la cabeza (antena)
+        d.line([(_p(300), _p(top + 6)), (_p(300), _p(top - 34))], fill=TEAL, width=_p(10))
+        _bolt(d, 300, top - 150, 1.0, math.sin(t * 3) * 0.12)
+    else:
+        _santa_hat(d, top, t)
 
     # mejillas
     cheek = Image.new("RGBA", img.size, (0, 0, 0, 0))
@@ -168,7 +184,7 @@ def draw(mouth=0.0, blink=0.0, pose="rest", t=0.0, look=(0.0, 0.0)):
 
 if __name__ == "__main__":
     out = sys.argv[1] if len(sys.argv) > 1 else "mascota.png"
-    poses = [dict(), dict(mouth=0.8, pose="wave", t=0.1), dict(mouth=0.4, pose="point"),
+    poses = [dict(hat=True), dict(mouth=0.8, pose="wave", t=0.1, hat=True), dict(mouth=0.4, pose="point"),
              dict(blink=1.0, pose="think", look=(0.6, -0.5)), dict(mouth=1.0, pose="wave", t=0.3)]
     sheet = Image.new("RGB", (BASE_W * len(poses), BASE_H), (45, 64, 64))
     for i, kw in enumerate(poses):

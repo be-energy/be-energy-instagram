@@ -8,40 +8,48 @@
       "type": "cover",
       "kicker": "Antes de cambiar",
       "title": "No compares *solo el precio*",
-      "subtitle": "4 cosas que miramos antes."
+      "subtitle": "4 cosas que miramos antes.",
+      "say": "¡Hola! Soy Chispa. Antes de cambiar de compañía de luz, no compares solo el precio. Te cuento cuatro cosas que miramos."
     },
     {
       "type": "point",
       "n": 1,
       "title": "Precio *por periodos*",
-      "body": "No todas las horas cuestan igual."
+      "body": "No todas las horas cuestan igual.",
+      "say": "Primero, el precio por periodos. No todas las horas cuestan lo mismo."
     },
     {
       "type": "point",
       "n": 2,
       "title": "Fijo o *indexado*",
-      "body": "Cada uno encaja con un perfil distinto."
+      "body": "Cada uno encaja con un perfil distinto.",
+      "say": "Segundo: precio fijo o indexado. Cada uno encaja con un perfil distinto."
     },
     {
       "type": "point",
       "n": 3,
       "title": "Ojo a la *permanencia*",
-      "body": "Y a lo que cuesta salir."
+      "body": "Y a lo que cuesta salir.",
+      "say": "Tercero, ojo a la permanencia, y a lo que cuesta salir."
     },
     {
       "type": "point",
       "n": 4,
       "title": "Tu forma *de consumir*",
-      "body": "La mejor oferta depende de ti."
+      "body": "La mejor oferta depende de ti.",
+      "say": "Y cuarto, tu forma de consumir. La mejor oferta depende de ti."
     },
     {
       "type": "cta",
       "title": "¿Comparamos *por ti?*",
       "body": "Con tus datos y sin compromiso.",
-      "button": "be-energy.es"
+      "button": "be-energy.es",
+      "say": "¿Quieres que comparemos por ti? Con tus datos y sin compromiso, en be-energy punto es."
     }
   ],
+  "narrator": "chispa",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "duration": 29.2
+  "duration": 30.8,
+  "voice": true
 }

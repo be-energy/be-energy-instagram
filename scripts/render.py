@@ -306,11 +306,15 @@ def render(post_dir):
     post_dir = Path(post_dir)
     spec = json.loads((post_dir / "post.json").read_text(encoding="utf-8"))
     slides = spec["slides"]
+    import xmas
+    xmas_on = xmas.active(spec)
     for old in post_dir.glob("*.jpg"):
         old.unlink()
     out = []
     for i, s in enumerate(slides, 1):
         img = RENDER[s["type"]](s, i, len(slides))
+        if xmas_on:
+            img = xmas.decorate_slide(img)
         p = post_dir / f"{i:02d}.jpg"
         img.save(p, "JPEG", quality=92, optimize=True)
         out.append(p.name)
