@@ -45,6 +45,17 @@ No centrarse solo en la potencia: quema a la audiencia. La consultoría ofrece m
 - Copy: gancho en la primera línea, 3–6 líneas con emojis moderados, CTA y 6–10 hashtags.
 - Hashtags base: #ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #eficienciaenergetica #potenciacontratada #empresas
 
+## Formato narrado con la mascota Chispa (indicación de Gerardo, 08/12/2026)
+El contenido era demasiado lineal: hay que hacerlo más visual, con un personaje que narre. Chispa es la mascota propia de be-energy (personaje verde con un rayo en la cabeza y un cable con enchufe; `scripts/mascot.py`). Habla con voz en off, la boca se mueve con la voz y lo que dice aparece en un bocadillo de subtítulos palabra a palabra.
+- **Se usa en:** el reel de la semana y la historia "Consejo rápido" del martes (en vídeo). Los teasers "Nuevo post" siguen siendo imagen.
+- **Requisito: voz.** Solo se usa si hay voz: un modelo de Piper en `assets/voices/*.onnx` (con `pip install --break-system-packages piper-tts`) o grabaciones reales en la carpeta de la pieza (`"audio": "voz_01.m4a"` en cada escena). Tras renderizar, comprobar que `post.json` queda con `"voice": true`. **Si sale `"voice": false`, no dejar el vídeo mudo en la cola:** usar el formato clásico (reel sin `narrator`, historia tipo `slide`) y avisar a Gerardo.
+- **Reel narrado:** añadir `"narrator": "chispa"` al `post.json` del reel y en cada escena un campo `"say"` con lo que dice la mascota. `python scripts/render_reel.py queue/<carpeta>`.
+- **Historia narrada:** `{"kind":"story","publish_at":"...","topic":"...","story":{"type":"narrated","scenes":[{"type":"point","n":1,"title":"...","body":"...","say":"..."},{"type":"cta","title":"...","button":"be-energy.es","say":"..."}]}}` (2–3 escenas, 10–15 s). `python scripts/render_story.py queue/<carpeta>` genera `story.mp4`.
+- **Cómo escribir el "say":** frases cortas y habladas, tuteando, como si Chispa se lo contara a un vecino ("¡Hola! ¿Sabes qué es lo primero que miro en una factura?"). 1–2 frases por escena; el reel entero, 25–40 s. El texto en pantalla (title/body) es un titular corto; el "say" lo explica, no lo repite palabra por palabra. Para la web, escribir "be-energy punto es" en el "say" (los subtítulos muestran "be-energy.es").
+- Poses (opcional, `"pose"`): `wave` (saluda), `point` (señala el texto), `think` (pensativo), `rest`. Por defecto: saluda en portada y cierre, señala en los puntos.
+- Revisión: extraer 6–8 fotogramas con ffmpeg y mirarlos (texto que no se corte, bocadillo legible, mascota entera) y comprobar la duración.
+- Mismas reglas de siempre: Chispa no inventa casos, clientes ni cifras, no presenta a be-energy como comercializadora y no ofrece ir a juntas.
+
 ## LinkedIn (perfil personal de Beatriz Sanz)
 - 2 posts por semana: **martes y jueves a las 9:00**. Carpeta `queue/AAAA-MM-DD-linkedin-tema` con `post.json`:
   `{"kind":"linkedin","publish_at":"...","topic":"...","approved":true,"text":"...","images":["01.jpg",...]}` (imágenes copiadas dentro de la carpeta: 1 imagen o varias diapositivas de un carrusel).

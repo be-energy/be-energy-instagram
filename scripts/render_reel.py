@@ -259,6 +259,12 @@ def encode(frames_iter, out, dur):
 def render(folder, preview=False):
     folder = Path(folder)
     spec = json.loads((folder / "post.json").read_text(encoding="utf-8"))
+    if spec.get("narrator"):
+        import render_narrated
+        spec = render_narrated.render_reel(folder, spec)
+        (folder / "post.json").write_text(json.dumps(spec, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"{folder}: reel.mp4 narrado ({spec['duration']} s, {'con voz' if spec['voice'] else 'SIN VOZ'})")
+        return
     scenes = spec["scenes"]
     built = []
     for s in scenes:

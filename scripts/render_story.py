@@ -52,6 +52,12 @@ def render(folder):
     folder = Path(folder)
     spec = json.loads((folder / "post.json").read_text(encoding="utf-8"))
     st = spec["story"]
+    if st["type"] == "narrated":
+        import render_narrated
+        spec = render_narrated.render_story(folder, spec)
+        (folder / "post.json").write_text(json.dumps(spec, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"{folder}: story.mp4 narrada ({spec['duration']} s, {'con voz' if spec['voice'] else 'SIN VOZ'})")
+        return
     if st["type"] == "teaser":
         src = None
         for base in ("queue", "published"):

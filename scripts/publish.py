@@ -102,6 +102,11 @@ def build_container(ig_id, folder, spec):
         c = upload_video(ig_id, folder / spec.get("video", "reel.mp4"), **params)
         wait_ready(c, tries=90, every=10)
         return c
+    if kind == "story" and spec.get("video"):
+        # historia narrada en vídeo (story.mp4)
+        c = upload_video(ig_id, folder / spec["video"], media_type="STORIES")
+        wait_ready(c, tries=90, every=10)
+        return c
     if kind == "story":
         c = call("POST", f"{ig_id}/media", media_type="STORIES", image_url=base + spec.get("images", ["story.jpg"])[0])["id"]
         wait_ready(c)
