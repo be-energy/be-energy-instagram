@@ -21,6 +21,7 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mascot  # noqa: E402
+import music  # noqa: E402
 import voice  # noqa: E402
 import xmas  # noqa: E402
 from render import GREY_L, LIGHT, LIME, TEAL, WHITE, ROOT, bebas, dm, draw_lines, fit  # noqa: E402
@@ -333,6 +334,10 @@ def mouth_at(sc, ts):
     return 0.0
 
 
+MUSIC_GAIN = 0.22   # volumen de la música de fondo (la voz llega a 1.0)
+MUSIC_ON = True
+
+
 def render_video(folder, scenes, out_name, cover_name=None):
     folder = Path(folder)
     with tempfile.TemporaryDirectory() as td:
@@ -380,6 +385,9 @@ def render_video(folder, scenes, out_name, cover_name=None):
             if p["data"] is not None:
                 a = int((t0 + LEAD_IN) * voice.RATE)
                 track[a:a + len(p["data"])] += p["data"][: len(track) - a]
+        if MUSIC_ON:
+            bg = music.make(len(track) / voice.RATE, voice.RATE, xmas=HAT, seed=sum(map(ord, folder.name))) * MUSIC_GAIN
+            track = track + music.duck(bg, track, voice.RATE)
         wav = Path(td) / "voz.wav"
         with wave.open(str(wav), "wb") as w:
             w.setnchannels(1)
@@ -402,8 +410,9 @@ def render_video(folder, scenes, out_name, cover_name=None):
 
 
 def _theme(spec):
-    global HAT
+    global HAT, MUSIC_ON
     HAT = xmas.active(spec)
+    MUSIC_ON = spec.get("music", True) is not False
     _cache.clear()
 
 
