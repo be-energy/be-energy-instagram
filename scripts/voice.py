@@ -102,11 +102,27 @@ def _piper(text, out_wav):
     return True
 
 
+import re
+
+# Pronunciación: cómo debe decir la voz algunas palabras (solo afecta al audio, no a los subtítulos).
+# be-energy se pronuncia "bi éneryi" (indicación de Gerardo, 08/12/2026).
+SPOKEN = [
+    (r"\bbe[- ]?energy(?:\.es| punto es)", "bi, éneryi punto es"),
+    (r"\bbe[- ]?energy\b", "bi, éneryi"),
+]
+
+
+def spoken(text):
+    for pat, rep in SPOKEN:
+        text = re.sub(pat, rep, text, flags=re.IGNORECASE)
+    return text
+
+
 def load_audio(text, out_wav, folder, scene):
     out_wav = Path(out_wav)
     if scene.get("audio"):
         _to_wav(Path(folder) / scene["audio"], out_wav)
-    elif not text or not _piper(text, out_wav):
+    elif not text or not _piper(spoken(text), out_wav):
         return None
     data, sr = _read_wav(out_wav)
     if sr != RATE:
