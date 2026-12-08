@@ -70,7 +70,20 @@ def wait_ready(container_id, tries=60, every=5):
     raise RuntimeError(f"Contenedor {container_id} no terminó a tiempo")
 
 
-def upload_video(ig_id, path, **params):
+def upload_video(ig_id, path, tries=3, **params):
+    """Sube un vídeo; Meta a veces responde ProcessingFailedError de forma intermitente,
+    así que se reintenta con un contenedor nuevo (hasta `tries` veces)."""
+    for k in range(tries):
+        try:
+            return _upload_video_once(ig_id, path, **params)
+        except RuntimeError as e:
+            if k == tries - 1 or "ProcessingFailed" not in str(e):
+                raise
+            print(f"Aviso: Meta falló al procesar el vídeo (intento {k + 1}/{tries}); reintento en 20 s")
+            time.sleep(20)
+
+
+def _upload_video_once(ig_id, path, **params):
     """Sube un vídeo con la subida reanudable de Meta (no depende de URLs públicas)."""
     c = call("POST", f"{ig_id}/media", upload_type="resumable", **params)
     cid = c["id"]
