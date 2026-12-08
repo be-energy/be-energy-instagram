@@ -8,40 +8,48 @@
       "type": "cover",
       "kicker": "Para tu negocio",
       "title": "Cierras en Navidad. *¿Y la luz?*",
-      "subtitle": "Repasa esto antes de irte."
+      "subtitle": "Repasa esto antes de irte.",
+      "say": "¡Hola! Soy Chispa. Si cierras tu negocio en Navidad, la luz no tiene por qué seguir trabajando. Repasa esto antes de irte."
     },
     {
       "type": "point",
       "n": 1,
       "title": "El *clima*",
-      "body": "Prográmalo para los días de cierre."
+      "body": "Prográmalo para los días de cierre.",
+      "say": "Primero, el clima. Prográmalo para los días en que no hay nadie."
     },
     {
       "type": "point",
       "n": 2,
       "title": "Rótulos y *luces*",
-      "body": "Revisa los horarios del temporizador."
+      "body": "Revisa los horarios del temporizador.",
+      "say": "Segundo, rótulos y luces. Revisa los horarios del temporizador."
     },
     {
       "type": "point",
       "n": 3,
       "title": "Neveras *vacías*",
-      "body": "Si no guardan nada, desconéctalas."
+      "body": "Si no guardan nada, desconéctalas.",
+      "say": "Tercero, las neveras vacías. Si no guardan nada, desconéctalas."
     },
     {
       "type": "point",
       "n": 4,
       "title": "Equipos *en espera*",
-      "body": "Apágalos del todo, no en reposo."
+      "body": "Apágalos del todo, no en reposo.",
+      "say": "Y cuarto, los equipos en espera. Apágalos del todo, no los dejes en reposo."
     },
     {
       "type": "cta",
       "title": "¿Y tu *contrato?*",
       "body": "Ese lo revisamos nosotros.",
-      "button": "be-energy.es"
+      "button": "be-energy.es",
+      "say": "¿Y tu contrato de luz? Ese lo revisamos nosotros. Pide tu estudio gratuito en be-energy punto es."
     }
   ],
+  "narrator": "chispa",
   "video": "reel.mp4",
   "cover": "cover.jpg",
-  "duration": 26.9
+  "duration": 33.4,
+  "voice": true
 }

@@ -48,14 +48,20 @@ def _piper(text, out_wav):
     if not model:
         return False
     try:
-        from piper import PiperVoice
+        try:
+            from piper_tts import PiperVoice
+        except ImportError:
+            from piper import PiperVoice
     except ImportError:
         raise SystemExit("Falta piper-tts: pip install --break-system-packages piper-tts")
     if _voice is None:
         _voice = PiperVoice.load(str(model))
     with wave.open(str(out_wav), "wb") as wf:
         try:
-            from piper import SynthesisConfig
+            try:
+                from piper_tts import SynthesisConfig
+            except ImportError:
+                from piper import SynthesisConfig
             _voice.synthesize_wav(text, wf, syn_config=SynthesisConfig(length_scale=float(os.environ.get("VOICE_SPEED", "0.95"))))
         except ImportError:
             _voice.synthesize(text, wf)
