@@ -26,3 +26,4 @@
 - 2026-12-08T12:12 · story · 2026-12-08-story-consejo · Story: localiza tu CUPS en la factura · https://www.instagram.com/stories/beenergy.es/4047603172029583833
 - 2026-12-09T10:00 · feed · 2026-12-09-despues-del-estudio · Qué pasa después del estudio: decides tú, con calma · https://www.instagram.com/p/DguUIr7jVAO/
 - 2026-12-09T10:00 · story · 2026-12-09-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4048261755645572570
+- 2026-12-10T08:00 · linkedin · 2026-12-10-linkedin-leer-factura · LinkedIn: entender la factura de luz para saber dónde mirar · https://www.linkedin.com/feed/update/urn:li:ugcPost:7536701476837138432/
