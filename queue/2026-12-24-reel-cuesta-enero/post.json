@@ -1,0 +1,48 @@
+{
+  "kind": "reel",
+  "publish_at": "2026-12-24T10:00:00+01:00",
+  "topic": "Reel: la cuesta de enero también pasa por la comunidad (felices fiestas)",
+  "caption": "¡Felices fiestas! 🎄 Y después… llega la cuesta de enero.\n\nLa luz del portal, la escalera, el ascensor o el garaje se paga entre todos los vecinos, a través de la cuota de la comunidad. Lo que se paga de más sale del bolsillo de cada familia.\n\nEnero es buen momento para revisarlo, antes de cerrar el presupuesto del año.\n\nEmpieza 2027 sabiendo lo que pagas 👉 estudio gratuito en be-energy.es (enlace en la bio)\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #economiafamiliar #cuestadeenero #navidad",
+  "narrator": "chispa",
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "¡Felices fiestas!",
+      "title": "La *cuesta de enero*",
+      "subtitle": "También pasa por la comunidad.",
+      "say": "¡Hola! Soy Chispa, y antes de nada: ¡felices fiestas! Pero después llega la cuesta de enero. Y también pasa por tu comunidad."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "La luz *común*",
+      "body": "Portal, escalera, ascensor, garaje…",
+      "say": "La luz del portal, la escalera, el ascensor o el garaje se paga entre todos los vecinos."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "De *tu cuota*",
+      "body": "Lo que sobra sale de cada casa.",
+      "say": "Así que lo que la comunidad paga de más sale de la cuota de cada familia."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "En *enero*",
+      "body": "Antes de cerrar el presupuesto.",
+      "say": "Por eso enero es un buen momento para revisarlo, antes de cerrar el presupuesto del año."
+    },
+    {
+      "type": "cta",
+      "title": "2027, *con calma*",
+      "body": "Lo miramos gratis.",
+      "button": "be-energy.es",
+      "say": "Empieza el año sabiendo lo que pagas. Pide tu estudio gratuito en be-energy punto es. ¡Felices fiestas!"
+    }
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "duration": 28.3,
+  "voice": true
+}

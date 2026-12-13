@@ -1,0 +1,51 @@
+{
+  "publish_at": "2026-12-23T10:00:00+01:00",
+  "topic": "De tu lado: por qué una consultora independiente y no una comercializadora",
+  "caption": "Cuando te llaman para \"mejorarte la tarifa\", ¿quién está de tu lado? 🤔\n\nUna comercializadora vende luz, y es normal que te ofrezca la suya. Nosotros no vendemos luz: miramos tu contrato y el mercado para decirte qué te conviene a ti.\n\nEscuchamos, analizamos tus datos, te lo explicamos claro y decides tú. Sin presión y sin letra pequeña.\n\nEste año, regálate tener a alguien de tu parte ✨ Estudio gratuito en be-energy.es (enlace en la bio) 🔗\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #empresas #consultoriaenergetica #tranquilidad #navidad",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Cómo trabajamos",
+      "title": "Alguien *de tu lado* con la luz",
+      "subtitle": "Por qué una consultora independiente y no una comercializadora."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "No *vendemos* luz",
+      "body": "No tenemos una tarifa propia que colocarte. Nuestro trabajo es mirar el mercado por ti."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Miramos *tu caso*",
+      "body": "Tu contrato, tus facturas y tu consumo real. No una oferta genérica para todos."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Te lo contamos *claro*",
+      "body": "Sin tecnicismos: qué pagas, por qué y qué opciones tienes."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Y decides *tú*",
+      "body": "Sin prisas ni presión. Con los datos delante y a tu ritmo."
+    },
+    {
+      "type": "cta",
+      "title": "¿Te echamos *una mano?*",
+      "body": "Mándanos una factura y la estudiamos contigo. Gratis y sin compromiso.",
+      "button": "Estudio gratuito · be-energy.es"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}
