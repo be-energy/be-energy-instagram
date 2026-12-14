@@ -30,3 +30,5 @@
 - 2026-12-10T10:12 · reel · 2026-12-10-reel-comparar-ofertas · Reel: comparar ofertas de luz con criterio · https://www.instagram.com/reel/Dgw6QMETEU7/
 - 2026-12-11T09:56 · story · 2026-12-11-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4049709109889490469
 - 2026-12-11T09:56 · feed · 2026-12-11-una-factura · Dato: con una factura basta para empezar el estudio · https://www.instagram.com/p/DgzdQrwDX2p/
+- 2026-12-14T11:00 · feed · 2026-12-14-renovacion-automatica · Renovaciones automáticas y permanencias del contrato de luz · https://www.instagram.com/p/Dg7S71qIK_t/
+- 2026-12-14T11:00 · story · 2026-12-14-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4051915665368440071
