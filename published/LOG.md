@@ -33,3 +33,4 @@
 - 2026-12-14T11:00 · feed · 2026-12-14-renovacion-automatica · Renovaciones automáticas y permanencias del contrato de luz · https://www.instagram.com/p/Dg7S71qIK_t/
 - 2026-12-14T11:00 · story · 2026-12-14-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4051915665368440071
 - 2026-12-15T08:01 · linkedin · 2026-12-15-linkedin-renovacion · LinkedIn: vencimientos y renovaciones automáticas · https://www.linkedin.com/feed/update/urn:li:ugcPost:7538513475237613568/
+- 2026-12-15T13:48 · story · 2026-12-15-story-consejo · Story: ponte un aviso antes de que venza el contrato · https://www.instagram.com/stories/beenergy.es/4052724785468892328
