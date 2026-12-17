@@ -37,3 +37,4 @@
 - 2026-12-16T09:01 · feed · 2026-12-16-un-tema-menos · Un tema menos para 2027: quitarse de encima la revisión de la luz · https://www.instagram.com/p/DhAO7sEFdI5/
 - 2026-12-16T09:57 · story · 2026-12-16-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4053333618277052658
 - 2026-12-17T08:04 · linkedin · 2026-12-17-linkedin-un-tema-menos · LinkedIn: un tema menos para 2027 (tranquilidad) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7539239034276192256/
+- 2026-12-17T09:54 · reel · 2026-12-17-reel-cierre-fiestas · Reel: cierras por fiestas, ¿y la luz? (empresas) · https://www.instagram.com/reel/DhC5wjquPu-/
