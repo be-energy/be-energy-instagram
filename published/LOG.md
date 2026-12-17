@@ -36,3 +36,4 @@
 - 2026-12-15T13:48 · story · 2026-12-15-story-consejo · Story: ponte un aviso antes de que venza el contrato · https://www.instagram.com/stories/beenergy.es/4052724785468892328
 - 2026-12-16T09:01 · feed · 2026-12-16-un-tema-menos · Un tema menos para 2027: quitarse de encima la revisión de la luz · https://www.instagram.com/p/DhAO7sEFdI5/
 - 2026-12-16T09:57 · story · 2026-12-16-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4053333618277052658
+- 2026-12-17T08:04 · linkedin · 2026-12-17-linkedin-un-tema-menos · LinkedIn: un tema menos para 2027 (tranquilidad) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7539239034276192256/
