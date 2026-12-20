@@ -1,0 +1,51 @@
+{
+  "publish_at": "2026-12-30T10:00:00+01:00",
+  "topic": "La luz también es margen: lo que tu negocio paga de más",
+  "caption": "Llega la factura de la luz, la pagas y sigues. ¿Te suena? 💡\n\nEn un negocio, la luz parece un gasto fijo, \"lo que toca\". Pero el contrato se puede revisar como cualquier otro gasto.\n\nY lo que se paga de más tiene nombre: es margen, es una mejora para el local, es tu sueldo o el de tu equipo.\n\nNo hace falta que te conviertas en experto. Para eso estamos nosotros. Empieza 2027 con las cuentas claras ✨ Estudio gratuito en be-energy.es (enlace en la bio) 🔗\n\n#ahorroenergetico #facturadelaluz #empresas #pymes #autonomos #comercio #eficienciaenergetica #navidad",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Para tu negocio",
+      "title": "La luz también *es margen*",
+      "subtitle": "Lo que pagas de más no llega ni al negocio ni a quien está detrás."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "¿Te *suena?*",
+      "body": "Llega la factura, la pagas y sigues. No hay tiempo para mirarla con calma."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "Parece un *gasto fijo*",
+      "body": "Se da por hecho que es lo que toca. Pero el contrato se puede revisar como cualquier otro gasto."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Ese dinero *tiene nombre*",
+      "body": "Es margen, es una mejora para el local, es tu sueldo o el de tu equipo."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Y tu tiempo, *también*",
+      "body": "No hace falta que te conviertas en experto en luz. Para eso estamos nosotros."
+    },
+    {
+      "type": "cta",
+      "title": "2027, con las *cuentas claras*",
+      "body": "Mándanos una factura y te decimos si pagas de más. Gratis y sin compromiso.",
+      "button": "Estudio gratuito · be-energy.es"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ]
+}

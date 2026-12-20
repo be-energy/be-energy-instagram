@@ -1,0 +1,48 @@
+{
+  "kind": "reel",
+  "publish_at": "2026-12-31T10:00:00+01:00",
+  "topic": "Reel: 3 propósitos de año nuevo para tu factura de luz",
+  "caption": "Último día del año. ¿Propósitos? Te proponemos tres para tu factura de luz, y estos sí se cumplen 🎄\n\n1️⃣ Apunta cuándo vence tu contrato, para que no se renueve sin mirarlo.\n2️⃣ Mira si tienes precio fijo o indexado.\n3️⃣ Repasa los servicios añadidos: a veces pagas cosas que no usas.\n\nY si prefieres no hacerlo solo, lo miramos contigo. Estudio gratuito en be-energy.es (enlace en la bio) 🔗\n\n¡Feliz año nuevo!\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #empresas #propositos2027 #navidad",
+  "narrator": "chispa",
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "¡Feliz 2027!",
+      "title": "3 propósitos *para tu luz*",
+      "subtitle": "Y estos sí se cumplen.",
+      "say": "¡Hola! Soy Chispa. Se acaba el año, así que te propongo tres propósitos para tu factura de luz. Y estos sí se cumplen."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "Apunta *el vencimiento*",
+      "body": "Que no se renueve sin mirarlo.",
+      "say": "Uno: apunta cuándo vence tu contrato, para que no se renueve sin que lo mires."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "¿Fijo o *indexado?*",
+      "body": "Saber qué precio pagas.",
+      "say": "Dos: mira si tienes precio fijo o indexado. No es lo mismo, y conviene saber cuál pagas."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Repasa *los extras*",
+      "body": "Servicios que quizá no usas.",
+      "say": "Tres: repasa los servicios añadidos de la factura. A veces pagas cosas que ni usas."
+    },
+    {
+      "type": "cta",
+      "title": "2027, *sin sustos*",
+      "body": "Lo miramos gratis.",
+      "button": "be-energy.es",
+      "say": "Y si prefieres no hacerlo solo, pide tu estudio gratuito en be-energy punto es. ¡Feliz año nuevo!"
+    }
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "duration": 29.1,
+  "voice": true
+}

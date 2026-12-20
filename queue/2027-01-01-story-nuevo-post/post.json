@@ -1,0 +1,12 @@
+{
+  "kind": "story",
+  "publish_at": "2027-01-01T10:30:00+01:00",
+  "topic": "Story: aviso de nuevo post",
+  "story": {
+    "type": "teaser",
+    "source": "2027-01-01-feliz-2027"
+  },
+  "images": [
+    "story.jpg"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "publish_at": "2026-12-29T13:00:00+01:00",
+  "topic": "Story: repasa los servicios añadidos de tu factura",
+  "story": {
+    "type": "narrated",
+    "scenes": [
+      {
+        "type": "point",
+        "title": "Repasa *los extras*",
+        "body": "Servicios añadidos en tu factura.",
+        "say": "Un consejo rápido: busca en tu factura líneas de servicios añadidos, como mantenimiento, asistencia o seguros."
+      },
+      {
+        "type": "cta",
+        "title": "¿De verdad *los usas?*",
+        "button": "be-energy.es",
+        "say": "Si no los usas, pregunta cómo quitarlos. Y si quieres, revisamos tu factura contigo gratis."
+      }
+    ]
+  },
+  "video": "story.mp4",
+  "duration": 12.5,
+  "voice": true
+}
