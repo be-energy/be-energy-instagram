@@ -40,3 +40,5 @@
 - 2026-12-17T09:54 · reel · 2026-12-17-reel-cierre-fiestas · Reel: cierras por fiestas, ¿y la luz? (empresas) · https://www.instagram.com/reel/DhC5wjquPu-/
 - 2026-12-18T09:52 · feed · 2026-12-18-doce-facturas · Dato: 12 facturas al año, ¿cuántas has mirado con calma? · https://www.instagram.com/p/DhFea4yH2Pz/
 - 2026-12-18T09:53 · story · 2026-12-18-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4054780917305921442
+- 2026-12-21T15:02 · feed · 2026-12-21-punta-llano-valle · Punta, llano y valle: los periodos de la factura de luz · https://www.instagram.com/p/DhNwO1XjSsa/
+- 2026-12-21T15:02 · story · 2026-12-21-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4057111053414133813
