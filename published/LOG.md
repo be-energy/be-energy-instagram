@@ -43,3 +43,4 @@
 - 2026-12-21T15:02 · feed · 2026-12-21-punta-llano-valle · Punta, llano y valle: los periodos de la factura de luz · https://www.instagram.com/p/DhNwO1XjSsa/
 - 2026-12-21T15:02 · story · 2026-12-21-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4057111053414133813
 - 2026-12-22T11:29 · linkedin · 2026-12-22-linkedin-periodos-pymes · LinkedIn: en qué horas consume tu negocio (periodos) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7541102546006986753/
+- 2026-12-22T19:15 · story · 2026-12-22-story-consejo · Story: mira cuánto consumes en cada periodo · https://www.instagram.com/stories/beenergy.es/4057962954505832239
