@@ -44,3 +44,5 @@
 - 2026-12-21T15:02 · story · 2026-12-21-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4057111053414133813
 - 2026-12-22T11:29 · linkedin · 2026-12-22-linkedin-periodos-pymes · LinkedIn: en qué horas consume tu negocio (periodos) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7541102546006986753/
 - 2026-12-22T19:15 · story · 2026-12-22-story-consejo · Story: mira cuánto consumes en cada periodo · https://www.instagram.com/stories/beenergy.es/4057962954505832239
+- 2026-12-23T13:40 · feed · 2026-12-23-de-tu-lado · De tu lado: por qué una consultora independiente y no una comercializadora · https://www.instagram.com/p/DhSwbirDcAe/
+- 2026-12-23T13:40 · story · 2026-12-23-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4058519310552749476
