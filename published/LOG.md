@@ -46,3 +46,5 @@
 - 2026-12-22T19:15 · story · 2026-12-22-story-consejo · Story: mira cuánto consumes en cada periodo · https://www.instagram.com/stories/beenergy.es/4057962954505832239
 - 2026-12-23T13:40 · feed · 2026-12-23-de-tu-lado · De tu lado: por qué una consultora independiente y no una comercializadora · https://www.instagram.com/p/DhSwbirDcAe/
 - 2026-12-23T13:40 · story · 2026-12-23-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4058519310552749476
+- 2026-12-24T13:44 · linkedin · 2026-12-24-linkedin-de-tu-lado · LinkedIn: por qué no vendo luz (alguien de tu lado) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7541861486286086145/
+- 2026-12-24T13:46 · reel · 2026-12-24-reel-cuesta-enero · Reel: la cuesta de enero también pasa por la comunidad (felices fiestas) · https://www.instagram.com/reel/DhVV4DMzM91/
