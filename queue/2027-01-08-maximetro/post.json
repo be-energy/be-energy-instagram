@@ -1,0 +1,58 @@
+{
+  "publish_at": "2027-01-08T10:00:00+01:00",
+  "topic": "El maxímetro: qué mide y qué te dice de tu potencia",
+  "caption": "¿Has visto alguna vez la palabra \"maxímetro\" en tu factura? Es uno de los datos más útiles y de los menos mirados 🔍\n\nEl maxímetro registra la potencia más alta que ha pedido tu instalación en cada periodo. Compararlo con la potencia contratada dice mucho:\n📉 Si queda siempre muy por debajo, quizá pagas potencia que no usas.\n📈 Si la supera, en 3.0TD pagas excesos y en 2.0TD el contador puede cortar la luz.\n\nEso sí: hay que mirar los 12 meses, no una factura suelta.\n\n¿Lo revisamos? Estudio gratuito en be-energy.es (enlace en la bio) 🔗\n\n#ahorroenergetico #facturadelaluz #potenciacontratada #maximetro #comunidaddepropietarios #administradordefincas #empresas #eficienciaenergetica",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Entiende tu factura",
+      "title": "El *maxímetro*, ese gran desconocido",
+      "subtitle": "El dato que te dice cuánta potencia usas de verdad."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "¿Qué *mide?*",
+      "body": "La potencia más alta que ha pedido tu instalación en cada periodo de facturación."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "¿Dónde *lo veo?*",
+      "body": "En muchas facturas, junto a la potencia contratada. Si no, en el área de clientes de tu distribuidora."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Muy por *debajo*",
+      "body": "Si mes tras mes queda lejos de lo contratado, puede que pagues potencia que no usas."
+    },
+    {
+      "type": "point",
+      "n": 4,
+      "title": "Por *encima*",
+      "body": "En 3.0TD, pasarte de la potencia contratada se paga como exceso. En 2.0TD, el contador puede cortar la luz."
+    },
+    {
+      "type": "point",
+      "n": 5,
+      "title": "Mira *el año entero*",
+      "body": "Un mes no basta: hay que ver los 12 meses y cada periodo antes de tocar nada."
+    },
+    {
+      "type": "cta",
+      "title": "¿Tu potencia *encaja?*",
+      "body": "Revisamos tu maxímetro y tu curva de consumo. Gratis y sin compromiso.",
+      "button": "Estudio gratuito · be-energy.es"
+    }
+  ],
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ]
+}

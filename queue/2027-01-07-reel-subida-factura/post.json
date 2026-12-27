@@ -1,0 +1,48 @@
+{
+  "kind": "reel",
+  "publish_at": "2027-01-07T10:00:00+01:00",
+  "topic": "Reel: ¿te ha subido la factura? Consumo, precio y comparar bien",
+  "caption": "¿Te ha llegado una factura de luz más alta de lo normal? Antes de agobiarte, mira esto 👇\n\n1️⃣ El consumo: ¿has gastado más kWh? En invierno hay más horas de luz encendida.\n2️⃣ El precio: ¿ha cambiado el €/kWh? Una revisión, el fin de una oferta o un precio indexado pueden explicarlo.\n3️⃣ Compara con el mismo mes del año pasado, no con el anterior.\n\nY fíjate en los días facturados: una factura de 35 días no se compara con una de 28.\n\n¿Sigue sin cuadrarte? Te la revisamos gratis en be-energy.es (enlace en la bio) 🔗\n\n#ahorroenergetico #facturadelaluz #comunidaddepropietarios #administradordefincas #empresas #eficienciaenergetica #cuestadeenero",
+  "narrator": "chispa",
+  "scenes": [
+    {
+      "type": "cover",
+      "kicker": "Vuelta a la rutina",
+      "title": "¿Te ha subido *la luz?*",
+      "subtitle": "Antes de agobiarte, mira esto.",
+      "say": "¡Hola! Soy Chispa. ¿Te ha llegado una factura de luz más alta de lo normal? Antes de agobiarte, mira tres cosas."
+    },
+    {
+      "type": "point",
+      "n": 1,
+      "title": "¿Más *consumo?*",
+      "body": "Mira los kWh de la factura.",
+      "say": "Uno: mira los kilovatios hora consumidos. En invierno hay más horas de luz encendida."
+    },
+    {
+      "type": "point",
+      "n": 2,
+      "title": "¿Otro *precio?*",
+      "body": "Mira el €/kWh de la energía.",
+      "say": "Dos: mira el precio de la energía. Puede cambiar por una revisión, por el fin de una oferta o por tener precio indexado."
+    },
+    {
+      "type": "point",
+      "n": 3,
+      "title": "Compara *bien*",
+      "body": "Con el mismo mes del año pasado.",
+      "say": "Tres: compárala con la del mismo mes del año pasado, no con la del mes anterior."
+    },
+    {
+      "type": "cta",
+      "title": "¿Lo miramos *contigo?*",
+      "body": "Estudio gratuito.",
+      "button": "be-energy.es",
+      "say": "¿Sigue sin cuadrarte? Mándanos la factura y la revisamos contigo, gratis, en be-energy punto es."
+    }
+  ],
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "duration": 30.4,
+  "voice": true
+}
