@@ -50,3 +50,5 @@
 - 2026-12-24T13:46 · reel · 2026-12-24-reel-cuesta-enero · Reel: la cuesta de enero también pasa por la comunidad (felices fiestas) · https://www.instagram.com/reel/DhVV4DMzM91/
 - 2026-12-25T13:38 · feed · 2026-12-25-felices-fiestas · Felicitación de Navidad: empieza 2027 sabiendo lo que pagas · https://www.instagram.com/p/DhX5yxwjbHK/
 - 2026-12-25T13:38 · story · 2026-12-25-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4059967857706205176
+- 2026-12-28T18:58 · feed · 2026-12-28-fijo-indexado · Precio fijo o indexado: qué significa cada uno · https://www.instagram.com/p/DhgM1fCJWrm/
+- 2026-12-28T18:58 · story · 2026-12-28-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4062303409045302410
