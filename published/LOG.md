@@ -52,3 +52,4 @@
 - 2026-12-25T13:38 · story · 2026-12-25-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4059967857706205176
 - 2026-12-28T18:58 · feed · 2026-12-28-fijo-indexado · Precio fijo o indexado: qué significa cada uno · https://www.instagram.com/p/DhgM1fCJWrm/
 - 2026-12-28T18:58 · story · 2026-12-28-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4062303409045302410
+- 2026-12-29T10:50 · linkedin · 2026-12-29-linkedin-fijo-indexado · LinkedIn: precio fijo o indexado, qué mirar en el contrato · https://www.linkedin.com/feed/update/urn:li:ugcPost:7543629565403926528/
