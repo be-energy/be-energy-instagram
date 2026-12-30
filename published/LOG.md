@@ -54,3 +54,5 @@
 - 2026-12-28T18:58 · story · 2026-12-28-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4062303409045302410
 - 2026-12-29T10:50 · linkedin · 2026-12-29-linkedin-fijo-indexado · LinkedIn: precio fijo o indexado, qué mirar en el contrato · https://www.linkedin.com/feed/update/urn:li:ugcPost:7543629565403926528/
 - 2026-12-29T18:47 · story · 2026-12-29-story-consejo · Story: repasa los servicios añadidos de tu factura · https://www.instagram.com/stories/beenergy.es/4063022445571203752
+- 2026-12-30T17:15 · feed · 2026-12-30-luz-es-margen · La luz también es margen: lo que tu negocio paga de más · https://www.instagram.com/p/DhlKlGVDLQq/
+- 2026-12-30T17:15 · story · 2026-12-30-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4063700832784037544
