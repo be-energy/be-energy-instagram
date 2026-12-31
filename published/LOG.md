@@ -56,3 +56,5 @@
 - 2026-12-29T18:47 · story · 2026-12-29-story-consejo · Story: repasa los servicios añadidos de tu factura · https://www.instagram.com/stories/beenergy.es/4063022445571203752
 - 2026-12-30T17:15 · feed · 2026-12-30-luz-es-margen · La luz también es margen: lo que tu negocio paga de más · https://www.instagram.com/p/DhlKlGVDLQq/
 - 2026-12-30T17:15 · story · 2026-12-30-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4063700832784037544
+- 2026-12-31T10:43 · linkedin · 2026-12-31-linkedin-margen-negocio · LinkedIn: la luz también es margen (cierre de año, pymes) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7544352520559730688/
+- 2026-12-31T10:44 · reel · 2026-12-31-reel-propositos · Reel: 3 propósitos de año nuevo para tu factura de luz · https://www.instagram.com/reel/DhnCkP3yDUk/
