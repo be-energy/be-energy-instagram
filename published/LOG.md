@@ -58,3 +58,5 @@
 - 2026-12-30T17:15 · story · 2026-12-30-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4063700832784037544
 - 2026-12-31T10:43 · linkedin · 2026-12-31-linkedin-margen-negocio · LinkedIn: la luz también es margen (cierre de año, pymes) · https://www.linkedin.com/feed/update/urn:li:ugcPost:7544352520559730688/
 - 2026-12-31T10:44 · reel · 2026-12-31-reel-propositos · Reel: 3 propósitos de año nuevo para tu factura de luz · https://www.instagram.com/reel/DhnCkP3yDUk/
+- 2027-01-01T16:38 · feed · 2027-01-01-feliz-2027 · Feliz 2027: un propósito que sí se cumple (entender tu factura) · https://www.instagram.com/p/DhqP9K7jRyv/
+- 2027-01-01T16:38 · story · 2027-01-01-story-nuevo-post · Story: aviso de nuevo post · https://www.instagram.com/stories/beenergy.es/4065131865271304615
